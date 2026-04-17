@@ -1,0 +1,12 @@
+target/
+*.class
+*.jar
+.git/
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Dockerfile
+.dockerignore
+.env
+deploy.sh
